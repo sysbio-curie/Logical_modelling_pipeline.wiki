@@ -1,1 +1,1 @@
-Welcome to the pipeline wiki!
+Full tutorial can be followed on <https://github.com/ArnauMontagud/pipeline/blob/master/wiki/Tutorial.md>
