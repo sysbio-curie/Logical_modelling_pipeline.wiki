@@ -10,4 +10,7 @@ Full tutorial can be followed on the dedicated [Tutorial webpage](https://github
 
 # Link to paper
 Description of the main results of our pipeline can be found at: 
+
 Arnau Montagud, Pauline Traynard, Loredana Martignetti, Eric Bonnet, Emmanuel Barillot, Andrei Zinovyev, Laurence Calzone; Conceptual and computational framework for logical modelling of biological networks deregulated in diseases, _Briefings in Bioinformatics_, bbx163, [https://doi.org/10.1093/bib/bbx163](https://doi.org/10.1093/bib/bbx163)
+
+This repository can be refered to with its own DOI: [![DOI](https://zenodo.org/badge/111694879.svg)](https://zenodo.org/badge/latestdoi/111694879)
