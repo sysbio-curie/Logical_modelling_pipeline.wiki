@@ -6,7 +6,7 @@ Using a model of initiation of the metastatic process, we present a pipeline of 
 All these approaches aim to verify that the model complies with what is known about the processes it describes and to increase the predictive power of these models. These approaches are implemented in easy-to-use tools, including BiNoM, OCSANA, GINsim, MaBoSS, Lemon-Tree and VidaExpert. 
 
 # Tutorial
-Full tutorial can be followed on the dedicated [Tutorial webpage](https://github.com/ArnauMontagud/pipeline/blob/master/doc/Tutorial.md)
+Full tutorial can be followed on the dedicated [Tutorial webpage](https://github.com/ArnauMontagud/pipeline/blob/master/doc/Tutorial_Cohen.md)
 
 # Link to paper
 Description of the main results of our pipeline can be found at: 
